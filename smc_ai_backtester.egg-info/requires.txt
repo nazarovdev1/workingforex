@@ -1,0 +1,8 @@
+backtrader
+pandas
+numpy
+matplotlib
+tensorflow
+scikit-learn
+yfinance
+tqdm

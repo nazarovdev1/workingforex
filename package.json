@@ -1,0 +1,30 @@
+{
+  "name": "forex-signal-telegram-bot",
+  "version": "1.0.0",
+  "description": "TwelveData API-dan foydalanuvchi forex signal Telegram boti",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "forex",
+    "signal",
+    "telegram",
+    "bot",
+    "savdo",
+    "twelvedata"
+  ],
+  "author": "Savdo Bot",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "ccxt": "^4.5.20",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

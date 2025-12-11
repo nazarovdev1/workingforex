@@ -1,0 +1,79 @@
+================================================================================
+          QO'LDA SERVERLARNI ISHGA TUSHIRISH YO'RIQNOMASI
+================================================================================
+
+Loyiha papkasi: /home/fedora/Volume D:/tradingbot
+Venv joyi: ~/tradingbot_venv
+
+================================================================================
+TERMINAL 1 - STRATEGY SERVER (Port 5000)
+================================================================================
+
+1. Terminalda yozing:
+
+source ~/tradingbot_venv/bin/activate
+cd "/home/fedora/Volume D:/tradingbot"
+python strategy_server.py
+
+================================================================================
+TERMINAL 2 - AI SERVER (Port 5001)
+================================================================================
+
+python ai_server.py
+
+================================================================================
+TERMINAL 3 - SMC SERVER (Port 8000)
+================================================================================
+
+python -m uvicorn smc_server:app --host 0.0.0.0 --port 8000
+
+================================================================================
+TERMINAL 4 - TELEGRAM BOT
+================================================================================
+
+node index.js
+
+================================================================================
+SERVERLARNI TO'XTATISH (Ctrl+C siz)
+================================================================================
+
+Boshqa terminalda quyidagilarni yozing:
+
+# Barcha serverlarni to'xtatish
+pkill -f strategy_server.py
+pkill -f ai_server.py
+pkill -f smc_server
+pkill -f "node index.js"
+
+# Yoki port bo'yicha
+kill $(lsof -ti :5000)
+kill $(lsof -ti :5001)
+kill $(lsof -ti :8000)
+
+================================================================================
+PORTLARNI TEKSHIRISH
+================================================================================
+
+
+# Barcha serverlarni to'xtatish
+./stop_all_servers.sh
+
+
+# Qaysi portlar band ekanini ko'rish
+lsof -i :5000
+lsof -i :5001
+lsof -i :8000
+
+# Yoki
+ss -tlnp | grep -E "5000|5001|8000"
+
+================================================================================
+
+start
+end
+pr3
+pr4
+tim2
+tim1
+prom1
+prom2

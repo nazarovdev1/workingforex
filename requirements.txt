@@ -1,0 +1,39 @@
+# SMC+AI Trading Bot Dependencies
+# Python 3.12 uchun optimallashtirilgan
+
+# Core Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning / AI
+tensorflow>=2.15.0
+scikit-learn>=1.3.0
+
+# Backtesting
+backtrader>=1.9.78
+
+# Visualization
+matplotlib>=3.7.0
+
+# Finance Data
+yfinance>=0.2.30
+
+# Web Framework
+flask>=3.0.0
+uvicorn>=0.24.0
+fastapi>=0.104.0
+
+# Progress Bar
+tqdm>=4.66.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Async Support
+aiohttp>=3.9.0
+
+# Telegram Bot
+python-telegram-bot>=20.6
+
+# Environment Variables
+python-dotenv>=1.0.0
